@@ -1,4 +1,5 @@
-# Anomaly Investigator
+# Anomaly Agent
+
 
 A multi-agent AI system for automated marketing performance anomaly detection, root cause analysis, and budget scenario simulation. Built on Google ADK, Gemini 2.5 Flash, and BigQuery.
 
